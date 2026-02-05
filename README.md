@@ -2,42 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Semester-wise Academic Performance | MSRIT</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Semester-wise SGPA and CGPA visualization for Ramaiah Institute of Technology (MSRIT), Bengaluru">
-  <style>
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-      margin: 40px;
-      color: #222;
-      background-color: #fff;
-    }
-    h1, h2 {
-      color: #111;
-    }
-    img {
-      max-width: 100%;
-      height: auto;
-      border: 1px solid #ddd;
-      margin-top: 20px;
-    }
-    .meta {
-      color: #555;
-      font-size: 0.95em;
-    }
-    .note {
-      background: #f7f7f7;
-      padding: 15px;
-      border-left: 4px solid #444;
-      margin-top: 20px;
-    }
-    footer {
-      margin-top: 40px;
-      font-size: 0.9em;
-      color: #666;
-    }
-  </style>
+ 
 </head>
 
 <body>
